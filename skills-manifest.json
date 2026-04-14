@@ -1,6 +1,7 @@
 {
-  "skills": [
-    {
+  "generated_at": "2026-04-14T00:00:00Z",
+  "skills": [  
+  {
       "name": "skill-alpha",
       "version": "1.0.0",
       "description": "A sample skill for testing - alpha variant",
