@@ -1,0 +1,45 @@
+{
+  "skills": [
+    {
+      "name": "skill-alpha",
+      "version": "1.0.0",
+      "description": "A sample skill for testing - alpha variant",
+      "author": "@tester",
+      "tags": ["test", "sample", "alpha"],
+      "path": "skills/skill-alpha"
+    },
+    {
+      "name": "skill-foxtrot",
+      "version": "1.0.0",
+      "description": "A sample skill for testing - foxtrot variant",
+      "author": "@tester",
+      "tags": ["test", "sample", "foxtrot"],
+      "path": "skills/skill-foxtrot"
+    },
+    {
+      "name": "skill-golf",
+      "version": "1.0.0",
+      "description": "A sample skill for testing - golf variant",
+      "author": "@tester",
+      "tags": ["test", "sample", "golf"],
+      "path": "skills/skill-golf"
+    },
+    {
+      "name": "skill-hotel",
+      "version": "1.0.0",
+      "description": "A sample skill for testing - hotel variant",
+      "author": "@tester",
+      "tags": ["test", "sample", "hotel"],
+      "path": "skills/skill-hotel"
+    }
+  ],
+  "bundles": [
+    {
+      "name": "test-bundle-2",
+      "description": "A test bundle containing all four sample skills",
+      "author": "@tester",
+      "tags": ["test", "sample"],
+      "path": "bundles/test_repo_2.json"
+    }
+  ]
+}

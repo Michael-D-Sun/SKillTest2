@@ -1,0 +1,9 @@
+{
+  "name": "test-bundle-2",
+  "skills": [
+    { "name": "skill-alpha", "repo": "SkillTest2" },
+    { "name": "skill-foxtrot", "repo": "SkillTest2" },
+    { "name": "skill-golf", "repo": "SkillTest2" },
+    { "name": "skill-hotel", "repo": "SkillTest2" }
+  ]
+}
